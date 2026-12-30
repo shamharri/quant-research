@@ -1,0 +1,71 @@
+# Quarto
+/.quarto/
+**/*.quarto_ipynb
+
+# Built site: GitHub Actions builds and publishes it, so it isn't committed
+/docs/
+
+# data folders
+**data/
+
+# Python
+venv/
+.venv/
+env/
+.env/
+**/.venv/
+**/venv/
+**/env/
+**/__pycache__/
+**/*.py[cod]
+.ipynb_checkpoints/
+__pypackages__/
+
+# Python tooling and test output
+.pytest_cache/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Secrets and private work (never pushed)
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+private/
+
+# Jupyter
+.jupyter/
+.virtual_documents/
+
+# Generated research artifacts and local caches
+*.log
+logs/
+.cache/
+__cache__/
+data/raw/*
+data/processed/*
+data/cache/*
+!data/**/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+*.swp
+*~
